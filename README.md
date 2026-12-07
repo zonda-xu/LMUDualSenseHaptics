@@ -1,5 +1,15 @@
 # LMU DualSense Haptics
 
+[![Release](https://img.shields.io/github/v/release/zonda-xu/LMUDualSenseHaptics)](https://github.com/zonda-xu/LMUDualSenseHaptics/releases/latest)
+[![Build & Tests](https://github.com/zonda-xu/LMUDualSenseHaptics/actions/workflows/windows-release.yml/badge.svg?branch=main)](https://github.com/zonda-xu/LMUDualSenseHaptics/actions/workflows/windows-release.yml)
+[![Downloads](https://img.shields.io/github/downloads/zonda-xu/LMUDualSenseHaptics/total)](https://github.com/zonda-xu/LMUDualSenseHaptics/releases)
+[![License](https://img.shields.io/github/license/zonda-xu/LMUDualSenseHaptics)](https://github.com/zonda-xu/LMUDualSenseHaptics/blob/main/LICENSE)
+[![Stars](https://img.shields.io/github/stars/zonda-xu/LMUDualSenseHaptics)](https://github.com/zonda-xu/LMUDualSenseHaptics/stargazers)
+![Windows](https://img.shields.io/badge/Windows-x64-0078D4)
+![.NET](https://img.shields.io/badge/.NET-8.0-512BD4?logo=dotnet)
+![DualSense](https://img.shields.io/badge/Controller-DualSense-003791?logo=playstation)
+
+
 为 **Le Mans Ultimate（勒芒终极版）** 提供 DualSense USB 自适应扳机和左右握把音圈反馈。当前正式版：**v1.0.1**。界面为中文。
 
 ## 功能
