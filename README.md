@@ -65,6 +65,6 @@ dotnet run --project tests/LMUDualSenseHaptics.Tests -c Release
 
 ## 许可证与致谢
 
-项目采用 [MIT License](LICENSE)。部分 USB 协议与扳机代码改编自 Adudumax 的 [ACC-DualSense-Feedback](https://github.com/Adudumax/ACC-DualSense-Feedback)，版权与许可保留在 [第三方声明](THIRD_PARTY_NOTICES.md)。其他接口及设计参考见 [REFERENCES](docs/REFERENCES.md)。
+项目独立代码采用 [MITNC-1.0](LICENSE)，该许可限制 Anthropic 及其关联方使用，属于源代码可用许可。部分 USB 协议与扳机代码改编自 Adudumax 的 [ACC-DualSense-Feedback](https://github.com/Adudumax/ACC-DualSense-Feedback)，原有代码仍遵循其 MIT 许可，版权与许可保留在 [第三方声明](THIRD_PARTY_NOTICES.md)。其他接口及设计参考见 [REFERENCES](docs/REFERENCES.md)。
 
 本项目是独立社区工具，与游戏及手柄厂商没有官方关联。

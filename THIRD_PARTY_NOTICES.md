@@ -1,6 +1,6 @@
 # 第三方声明
 
-本应用独立代码按根目录 MIT LICENSE 分发。以下改编代码保留原作者许可：
+本应用独立代码按根目录 MITNC-1.0 LICENSE 分发。以下上游代码保留原作者的 MIT 许可；MITNC-1.0 不撤销或限制上游作者对其代码已授予的权利：
 
 ## ACC-DualSense-Feedback
 
